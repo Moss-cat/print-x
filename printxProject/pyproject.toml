@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "print-x"                    # PyPI 上的包名（用户 pip install 用这个）
+version = "0.1.0"
+description = "Enhanced print with colors, timestamps and overlay support"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "林晋右", email = "moscatolin@qq.com"}]
+requires-python = ">=3.7"
+dependencies = ["colorama>=0.4.6"]  # 依赖 colorama
+
+[project.urls]
+Homepage = "https://github.com/moss-cat/print-x"
